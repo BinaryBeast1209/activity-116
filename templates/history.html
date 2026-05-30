@@ -1,0 +1,15 @@
+<html>
+<head>
+    <title>AI Car Concept History</title>
+    <link rel='stylesheet' href='static/style.css'>
+</head>
+<body>
+    <h1>AI Car Concept History</h1>
+    <ul>
+    {% for concept in concepts %}
+        <li>{{ concept }}</li>
+    {% endfor %}
+    </ul>
+    <a href='/'>Back to Home</a>
+</body>
+</html>

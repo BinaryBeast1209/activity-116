@@ -1,0 +1,19 @@
+<html>
+<head>
+    <title>AI Car Concept Lab</title>
+    <link rel='stylesheet' href='static/style.css'>
+</head>
+<body>
+    <h1>AI Car Concept Lab</h1>
+    <form method='post'>
+        <input type='text' name='user_input' placeholder='Enter your car concept idea'>
+        <input type='submit' value='Generate Concept'>
+    </form>
+    {% if concept %}
+        <h2>Generated Concept:</h2>
+        <p>{{ concept }}</p>
+    {% endif %}
+    <a href='/history'>View Concept History</a>
+    <script src='static/script.js'></script>
+</body>
+</html>

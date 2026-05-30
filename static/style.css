@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #00698f;
+}
+
+input[type='text'] {
+    width: 50%;
+    height: 30px;
+    font-size: 18px;
+    padding: 10px;
+    margin: 10px;
+}
+
+input[type='submit'] {
+    width: 20%;
+    height: 30px;
+    font-size: 18px;
+    padding: 10px;
+    margin: 10px;
+    background-color: #00698f;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: #00698f;
+}
